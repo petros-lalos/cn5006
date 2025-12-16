@@ -19,6 +19,7 @@ if ($conn->connect_error) {
 $sql = "DELETE FROM users WHERE u_id='$u_id'";
 if ($conn->query($sql) === TRUE) {
     //echo "Record deleted successfully";
+    //Ayto einai ena sxolio!!!
     header('Location: crud.php?alert=true');
 } else {    echo "Error deleting record: " . $conn->error; }
 $conn->close(); ?>
